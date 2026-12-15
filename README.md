@@ -22,6 +22,13 @@ The TV shows the board. Your phone runs the show.
 | ![TV board with answers revealed](docs/board.jpg) | <img src="docs/phone.jpg" alt="Host controls on the phone" width="220"> |
 | ![Steal after three strikes](docs/steal.jpg) | ![Fast Money win](docs/fast-money.jpg) |
 
+## Product notes
+
+- **Played at a real game night:** about 10 people in two teams, around 10 rounds of survey questions. We skipped Fast Money.
+- **The host uses a phone, not the laptop,** so they can stand with the room, hands free, instead of sitting at a laptop or propping it on a stand. The controls are simple enough to run from one hand.
+- **The board never receives unrevealed answers.** The laptop sits in plain view, and anything sent to it could be found in the browser's developer tools, so the server sends an answer to the board only once it's revealed.
+- **What watching it changed:** the guests' side held up as built. The fixes were on the host side: making the controls more intuitive, so the host taps the right button mid-round.
+
 ## How it works
 
 ```
