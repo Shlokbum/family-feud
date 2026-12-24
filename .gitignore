@@ -2,6 +2,7 @@ node_modules/
 .DS_Store
 .game-state.json
 questions-original.json
+questions-played.json
 
 # promo working files (the finished video lives in docs/)
 promo/img/

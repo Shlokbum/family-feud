@@ -15,6 +15,10 @@ const OUT = path.join(__dirname, 'family-feud-launch.mp4');
 const POSTER = path.join(__dirname, 'family-feud-poster.jpg');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const PORT = 3200;
+const DEMO_QUESTION = {
+  id: 1, type: 'funny', question: 'Name a reason someone leaves a party early.',
+  answers: [['Too drunk', 30], ['Got sick', 20], ['Work in the morning', 20], ['Ex showed up', 15], ['Boring party', 15]],
+};
 const LENGTH = 36500;                                     // ms
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -29,6 +33,10 @@ function startDemoServer() {
   fs.rmSync(DEMO, { recursive: true, force: true });
   fs.mkdirSync(DEMO, { recursive: true });
   for (const f of ['server.js', 'questions.json']) fs.copyFileSync(path.join(ROOT, f), path.join(DEMO, f));
+  // The script plays this question, so add it to the demo copy even if questions.json has changed.
+  const file = path.join(DEMO, 'questions.json');
+  const rest = JSON.parse(fs.readFileSync(file, 'utf8')).filter(q => q.id !== 1);
+  fs.writeFileSync(file, JSON.stringify([DEMO_QUESTION, ...rest]));
   fs.cpSync(path.join(ROOT, 'public'), path.join(DEMO, 'public'), { recursive: true });
   const proc = spawn('node', ['server.js'], {
     cwd: DEMO, env: { ...process.env, PORT: String(PORT), HOST_URL: 'http://192.168.1.20:3000/host' }, stdio: 'ignore',
