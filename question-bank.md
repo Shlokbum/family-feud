@@ -1,6 +1,6 @@
 # Family Feud — Host Question Bank
 
-40 survey questions · points are out of 100 surveyed people
+42 survey questions · points are out of 100 surveyed people
 
 ### 1. Name a red flag on a first date.  ·  🌶️ Spicy
 
@@ -409,3 +409,23 @@
 | 3 | Your nose | 20 |
 | 4 | Hot food | 12 |
 | 5 | Whistle | 8 |
+
+### 41. Name something friends argue about while planning a trip.  ·  🟦 Classic
+
+| # | Answer | Points |
+|---|---|---|
+| 1 | Destination | 41 |
+| 2 | Where to stay | 25 |
+| 3 | Splitting money | 23 |
+| 4 | How to travel | 3 |
+
+### 42. Name something grandparents say was better in their time.  ·  🟦 Classic
+
+| # | Answer | Points |
+|---|---|---|
+| 1 | Food | 33 |
+| 2 | People / relationships | 15 |
+| 3 | Air | 10 |
+| 4 | Movies / TV serials | 9 |
+| 5 | Songs | 8 |
+| 6 | Sanskaar / manners | 7 |

@@ -38,5 +38,7 @@
   {"id": 59, "type": "funny", "question": "Name something that moves very slowly.", "answers": [["Tortoise", 30], ["Snail", 25], ["Traffic", 20], ["Government office", 15], ["Internet", 10]]},
   {"id": 60, "type": "spicy", "question": "Name something that goes in your mouth but you never swallow.", "answers": [["Gum", 35], ["Toothpaste", 25], ["Mouthwash", 15], ["Toothbrush", 15], ["Paan / tobacco", 10]]},
   {"id": 61, "type": "funny", "question": "Name something that disappears too fast.", "answers": [["Salary", 40], ["Weekend", 25], ["Food", 15], ["Phone battery", 12], ["Hair", 8]]},
-  {"id": 62, "type": "spicy", "question": "Name something you blow.", "answers": [["Balloon", 35], ["Candles", 25], ["Your nose", 20], ["Hot food", 12], ["Whistle", 8]]}
+  {"id": 62, "type": "spicy", "question": "Name something you blow.", "answers": [["Balloon", 35], ["Candles", 25], ["Your nose", 20], ["Hot food", 12], ["Whistle", 8]]},
+  {"id": 63, "type": "classic", "question": "Name something friends argue about while planning a trip.", "answers": [["Destination", 41], ["Where to stay", 25], ["Splitting money", 23], ["How to travel", 3]]},
+  {"id": 64, "type": "classic", "question": "Name something grandparents say was better in their time.", "answers": [["Food", 33], ["People / relationships", 15], ["Air", 10], ["Movies / TV serials", 9], ["Songs", 8], ["Sanskaar / manners", 7]]}
 ]
