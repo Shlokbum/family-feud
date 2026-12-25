@@ -14,7 +14,7 @@ The TV shows the board. Your phone runs the show.
 - **Face-offs that settle themselves.** Tap who buzzed in and what each team answered. The #1 answer wins outright; otherwise the higher answer wins, and the TV asks the winners to play or pass.
 - **Strikes and steals.** Three strikes slam red X's onto the TV and hand the other team one guess to steal the pot.
 - **Fast Money.** Two players, five questions, 20 and 25 second clocks, Player 1's answers hidden while Player 2 plays, and a duplicate buzzer.
-- **40 survey questions** with answers and points, filtered Classic, Funny or Spicy.
+- **42 survey questions** with answers and points, filtered Classic, Funny or Spicy.
 - **Host safety nets:** Undo, score fixes, adjustable round count, a "hide the board" switch, and a rejoin QR code if the host's phone drops off.
 
 | TV board | Host phone |
@@ -65,7 +65,7 @@ The questions live in [`questions.json`](questions.json). Each one is a question
   "answers": [["Too drunk", 30], ["Got sick", 20], ["Work in the morning", 20], ["Ex showed up", 15], ["Boring party", 15]] }
 ```
 
-[`question-bank.md`](question-bank.md) is a printable list of all 40.
+[`question-bank.md`](question-bank.md) is a printable list of all 42.
 
 ## How the launch video was made
 
